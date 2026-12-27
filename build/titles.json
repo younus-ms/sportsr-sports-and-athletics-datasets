@@ -1,0 +1,502 @@
+[
+[
+"A",
+"Matches recorded in the English league file"
+],
+[
+"A",
+"Goals scored across all recorded matches"
+],
+[
+"A",
+"Home wins as a share of all matches"
+],
+[
+"A",
+"Draws as a share of all matches"
+],
+[
+"A",
+"Away wins as a share of all matches"
+],
+[
+"A",
+"Home-win share in the first twenty seasons against the last twenty"
+],
+[
+"A",
+"Goals per match in the first season against the last"
+],
+[
+"A",
+"Highest-scoring season in the file"
+],
+[
+"A",
+"Lowest-scoring season in the file"
+],
+[
+"A",
+"Most common scoreline"
+],
+[
+"A",
+"Share of goalless draws"
+],
+[
+"A",
+"Share of matches with five goals or more"
+],
+[
+"A",
+"Largest winning margin in the file"
+],
+[
+"A",
+"Distinct clubs named in the file"
+],
+[
+"A",
+"Club with the most matches in the file"
+],
+[
+"A",
+"Best home win rate among clubs with 300 or more home matches"
+],
+[
+"A",
+"Goals per match in the top tier against the fourth tier"
+],
+[
+"A",
+"Home-win share in the fourth tier"
+],
+[
+"A",
+"Season-and-tier groups with fewer matches than a full double round-robin"
+],
+[
+"A",
+"Matches in the curtailed 2019/20 season"
+],
+[
+"A",
+"Rows where goal difference disagrees with the score"
+],
+[
+"A",
+"Matches involving the four Welsh clubs named in the file"
+],
+[
+"A",
+"Decade with the highest draw rate"
+],
+[
+"A",
+"Average winning margin per match"
+],
+[
+"A",
+"Season with the most clubs"
+],
+[
+"B",
+"Matches recorded in the Serie A file"
+],
+[
+"B",
+"Goals per match in Serie A"
+],
+[
+"B",
+"Home-win share in Serie A"
+],
+[
+"B",
+"Draw rate in Serie A"
+],
+[
+"B",
+"Goals per match in the first Serie A decade"
+],
+[
+"B",
+"Goals per match in the 1970s"
+],
+[
+"B",
+"Lowest-scoring Serie A season"
+],
+[
+"B",
+"Highest-scoring Serie A season"
+],
+[
+"B",
+"Share of goalless draws in Serie A"
+],
+[
+"B",
+"Largest win in the Serie A file"
+],
+[
+"B",
+"Club with the most Serie A seasons"
+],
+[
+"B",
+"Seasons present in the Serie A file"
+],
+[
+"B",
+"Matches in the 1945/46 season"
+],
+[
+"B",
+"Matches in the two seasons after the war"
+],
+[
+"B",
+"Juventus home-win rate"
+],
+[
+"B",
+"Serie A and the English league in the 1970s"
+],
+[
+"B",
+"Serie A and the English league since 2010"
+],
+[
+"B",
+"Decade with the strongest home advantage in Serie A"
+],
+[
+"C",
+"ATP matches in the 2019 file"
+],
+[
+"C",
+"Date span of the 2019 ATP file"
+],
+[
+"C",
+"Share of ATP matches won by the lower-ranked player"
+],
+[
+"C",
+"Average ranking gap between winner and loser"
+],
+[
+"C",
+"Bookmaker favourite win rate"
+],
+[
+"C",
+"Biggest ranking upset in the file"
+],
+[
+"C",
+"Win rates of Nadal, Djokovic and Federer in 2019"
+],
+[
+"C",
+"Player with the most ATP match wins"
+],
+[
+"C",
+"Best win rate among players with 20 or more matches"
+],
+[
+"C",
+"Upset rate by surface"
+],
+[
+"C",
+"Grand Slam matches in the file"
+],
+[
+"C",
+"Upset rate at the Grand Slams"
+],
+[
+"C",
+"Retirements and walkovers"
+],
+[
+"C",
+"Rows where the set scores disagree with the set count"
+],
+[
+"C",
+"The match labelled \"Sched\" in the file"
+],
+[
+"C",
+"The match labelled \"Awarded\""
+],
+[
+"C",
+"Average sets per ATP match"
+],
+[
+"C",
+"Win rate of top-10 players against players outside the top 10"
+],
+[
+"C",
+"Tournament with the most matches"
+],
+[
+"C",
+"Upset rate in best-of-five against best-of-three"
+],
+[
+"D",
+"WTA matches in the 2019 file"
+],
+[
+"D",
+"Share of WTA matches won by the lower-ranked player"
+],
+[
+"D",
+"Average ranking gap in WTA matches"
+],
+[
+"D",
+"Bookmaker favourite win rate on the WTA"
+],
+[
+"D",
+"Retirements on the WTA tour"
+],
+[
+"D",
+"Best WTA win rate among players with 20 or more matches"
+],
+[
+"D",
+"Player with the most WTA match wins"
+],
+[
+"D",
+"Share of WTA matches that went to three sets"
+],
+[
+"D",
+"Biggest WTA ranking upset"
+],
+[
+"D",
+"WTA upset rate by surface"
+],
+[
+"D",
+"WTA Grand Slam matches"
+],
+[
+"D",
+"WTA top-10 win rate against players outside the top 10"
+],
+[
+"D",
+"Average sets per WTA match"
+],
+[
+"E",
+"Player-tournament rows in the PGA file"
+],
+[
+"E",
+"Date span of the 2022 PGA season"
+],
+[
+"E",
+"Share of player-entries that made the cut"
+],
+[
+"E",
+"Hardest event by average score to par"
+],
+[
+"E",
+"Easiest event by average score to par"
+],
+[
+"E",
+"Correlation between strokes gained and finishing position"
+],
+[
+"E",
+"Average strokes gained per entry"
+],
+[
+"E",
+"Total prize money in the file"
+],
+[
+"E",
+"Largest purse in the season"
+],
+[
+"E",
+"Duplicate player-event row"
+],
+[
+"E",
+"Made-cut entries with no finishing position"
+],
+[
+"E",
+"Missed-cut entries with a finishing position"
+],
+[
+"E",
+"Event with no winner row"
+],
+[
+"E",
+"Average and largest field size"
+],
+[
+"E",
+"Average score to par across the file"
+],
+[
+"E",
+"Best strokes-gained average with eight or more entries"
+],
+[
+"E",
+"Correlation between putting and finishing position"
+],
+[
+"F",
+"Wins range in the 2019 MLB table"
+],
+[
+"F",
+"Wins range in the 2024 MLB table"
+],
+[
+"F",
+"Runs scored across the league in 2019"
+],
+[
+"F",
+"Home runs in 2019 and 2024"
+],
+[
+"F",
+"Strikeouts in 2019 and 2024"
+],
+[
+"F",
+"Correlation between runs scored and wins"
+],
+[
+"F",
+"Clubs that match across the two MLB tables"
+],
+[
+"F",
+"Sum of wins against the games a season contains"
+],
+[
+"F",
+"League batting average in the two seasons"
+],
+[
+"G",
+"Warriors record in 2015/16"
+],
+[
+"G",
+"Warriors record in 2018/19"
+],
+[
+"G",
+"Points scored per game in the two seasons"
+],
+[
+"G",
+"Points allowed per game in the two seasons"
+],
+[
+"G",
+"Home and away win rates in 2015/16"
+],
+[
+"G",
+"Home and away win rates in 2018/19"
+],
+[
+"G",
+"Three-point attempts per game"
+],
+[
+"G",
+"Three-pointers made per game"
+],
+[
+"G",
+"Win rate when making 15 or more three-pointers"
+],
+[
+"G",
+"Correlation between turnovers and scoring margin"
+],
+[
+"G",
+"Biggest win and biggest loss in 2015/16"
+],
+[
+"G",
+"Three-point volume against the rest of the box score"
+],
+[
+"H",
+"Rows across all nine datasets"
+],
+[
+"H",
+"Columns across all nine datasets"
+],
+[
+"H",
+"Columns that could carry a nationality or country"
+],
+[
+"H",
+"Date span of the collection"
+],
+[
+"H",
+"Datasets that cover a single season"
+],
+[
+"H",
+"Share of all rows in the largest table"
+],
+[
+"H",
+"Conflicting duplicate rows in the collection"
+],
+[
+"H",
+"Rows with an internal contradiction"
+],
+[
+"H",
+"Datasets that are repackaged from another R package"
+],
+[
+"H",
+"Datasets whose licence is not stated in the package"
+],
+[
+"H",
+"Player names shared between the ATP and WTA tables"
+]
+]

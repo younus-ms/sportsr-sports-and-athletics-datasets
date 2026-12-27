@@ -1,0 +1,307 @@
+{
+ "checks": [
+  {
+   "id": "an-001",
+   "en": "Rows in english_football",
+   "expected": "203956",
+   "printed": "203,956",
+   "pass": true
+  },
+  {
+   "id": "an-002",
+   "en": "Total goals in english_football",
+   "expected": "584042",
+   "printed": "584,042",
+   "pass": true
+  },
+  {
+   "id": "an-003",
+   "en": "Home-win share, English file",
+   "expected": "50.50%",
+   "printed": "50.50%",
+   "pass": true
+  },
+  {
+   "id": "an-005",
+   "en": "Away-win share, English file",
+   "expected": "24.22%",
+   "printed": "24.22%",
+   "pass": true
+  },
+  {
+   "id": "an-008",
+   "en": "Highest goals-per-match season",
+   "expected": "4.629",
+   "printed": "4.629 (1889/90)",
+   "pass": true
+  },
+  {
+   "id": "an-010",
+   "en": "Most common scoreline count",
+   "expected": "23679",
+   "printed": "1-1 (23,679)",
+   "pass": true
+  },
+  {
+   "id": "an-011",
+   "en": "Share of 0-0 matches, English",
+   "expected": "7.22%",
+   "printed": "7.22%",
+   "pass": true
+  },
+  {
+   "id": "an-013",
+   "en": "Largest winning margin, English",
+   "expected": "13",
+   "printed": "13–0",
+   "pass": true
+  },
+  {
+   "id": "an-014",
+   "en": "Distinct clubs, English",
+   "expected": "146",
+   "printed": "146",
+   "pass": true
+  },
+  {
+   "id": "an-015",
+   "en": "Matches of the busiest club",
+   "expected": "5098",
+   "printed": "5,098",
+   "pass": true
+  },
+  {
+   "id": "an-019",
+   "en": "Season-and-tier groups short of a full schedule",
+   "expected": "35",
+   "printed": "35 / 401",
+   "pass": true
+  },
+  {
+   "id": "an-026",
+   "en": "Rows in italian_football",
+   "expected": "27684",
+   "printed": "27,684",
+   "pass": true
+  },
+  {
+   "id": "an-027",
+   "en": "Goals per match, Serie A",
+   "expected": "2.564",
+   "printed": "2.564",
+   "pass": true
+  },
+  {
+   "id": "an-028",
+   "en": "Home-win share, Serie A",
+   "expected": "48.65%",
+   "printed": "48.65%",
+   "pass": true
+  },
+  {
+   "id": "an-029",
+   "en": "Draw rate, Serie A",
+   "expected": "29.80%",
+   "printed": "29.80%",
+   "pass": true
+  },
+  {
+   "id": "an-034",
+   "en": "Share of 0-0 matches, Serie A",
+   "expected": "10.89%",
+   "printed": "10.89%",
+   "pass": true
+  },
+  {
+   "id": "an-035",
+   "en": "Largest win in Serie A",
+   "expected": "10",
+   "printed": "10–0",
+   "pass": true
+  },
+  {
+   "id": "an-036",
+   "en": "Serie A seasons of the most frequent club",
+   "expected": "91",
+   "printed": "Inter (91)",
+   "pass": true
+  },
+  {
+   "id": "an-044",
+   "en": "Rows in atp_matches_2019",
+   "expected": "2610",
+   "printed": "2,610",
+   "pass": true
+  },
+  {
+   "id": "an-046",
+   "en": "ATP upset share",
+   "expected": "38.47%",
+   "printed": "38.47%",
+   "pass": true
+  },
+  {
+   "id": "an-047",
+   "en": "Mean ATP ranking gap",
+   "expected": "20.74",
+   "printed": "20.74",
+   "pass": true
+  },
+  {
+   "id": "an-050",
+   "en": "Nadal win rate 2019",
+   "expected": "86.67%",
+   "printed": "86.67% / 85.71% / 85.00%",
+   "pass": true
+  },
+  {
+   "id": "an-051",
+   "en": "Most ATP wins by one player",
+   "expected": "58",
+   "printed": "Medvedev D. (58)",
+   "pass": true
+  },
+  {
+   "id": "an-054",
+   "en": "Grand Slam matches, ATP",
+   "expected": "508",
+   "printed": "508 (19.46%)",
+   "pass": true
+  },
+  {
+   "id": "an-056",
+   "en": "Retirements plus walkovers, ATP",
+   "expected": "78",
+   "printed": "78 (2.99%)",
+   "pass": true
+  },
+  {
+   "id": "an-057",
+   "en": "Rows where set scores and set counts disagree",
+   "expected": "47",
+   "printed": "47",
+   "pass": true
+  },
+  {
+   "id": "an-060",
+   "en": "Average sets per ATP match",
+   "expected": "2.60",
+   "printed": "2.60",
+   "pass": true
+  },
+  {
+   "id": "an-064",
+   "en": "Rows in wta_matches_2019",
+   "expected": "2472",
+   "printed": "2,472",
+   "pass": true
+  },
+  {
+   "id": "an-065",
+   "en": "WTA upset share",
+   "expected": "36.25%",
+   "printed": "36.25%",
+   "pass": true
+  },
+  {
+   "id": "an-068",
+   "en": "WTA retirements",
+   "expected": "88",
+   "printed": "88 (3.56%)",
+   "pass": true
+  },
+  {
+   "id": "an-077",
+   "en": "Rows in pga_results",
+   "expected": "3676",
+   "printed": "3,676",
+   "pass": true
+  },
+  {
+   "id": "an-079",
+   "en": "Share of entries making the cut",
+   "expected": "59.87%",
+   "printed": "59.87%",
+   "pass": true
+  },
+  {
+   "id": "an-082",
+   "en": "Correlation strokes gained with finishing position",
+   "expected": "-0.914",
+   "printed": "-0.914",
+   "pass": true
+  },
+  {
+   "id": "an-086",
+   "en": "Rows in the duplicate pair",
+   "expected": "2",
+   "printed": "2 (Si Woo Kim)",
+   "pass": true
+  },
+  {
+   "id": "an-087",
+   "en": "Made-cut entries with no finishing position",
+   "expected": "368",
+   "printed": "368",
+   "pass": true
+  },
+  {
+   "id": "an-094",
+   "en": "Most wins in the 2019 MLB table",
+   "expected": "107",
+   "printed": "47–107",
+   "pass": true
+  },
+  {
+   "id": "an-096",
+   "en": "Total runs in 2019",
+   "expected": "23467",
+   "printed": "23,467",
+   "pass": true
+  },
+  {
+   "id": "an-101",
+   "en": "Sum of wins in the 2019 MLB table",
+   "expected": "2429",
+   "printed": "2,429 / 2,429",
+   "pass": true
+  },
+  {
+   "id": "an-103",
+   "en": "Warriors wins in 2015/16",
+   "expected": "73",
+   "printed": "73–9",
+   "pass": true
+  },
+  {
+   "id": "an-105",
+   "en": "Warriors points per game 2015/16",
+   "expected": "114.89",
+   "printed": "114.89 / 117.68",
+   "pass": true
+  },
+  {
+   "id": "an-115",
+   "en": "Rows in all nine tables",
+   "expected": "240622",
+   "printed": "240,622",
+   "pass": true
+  },
+  {
+   "id": "an-116",
+   "en": "Columns in all nine tables",
+   "expected": "216",
+   "printed": "216",
+   "pass": true
+  },
+  {
+   "id": "an-122",
+   "en": "Rows with an internal contradiction",
+   "expected": "454",
+   "printed": "454",
+   "pass": true
+  }
+ ],
+ "selftest": "43/43 figures match; 16/16 screen checks ok; 7/7 controls responsive; 0 JavaScript errors; languages: ar + en",
+ "sha": "c7119bd64f9694efe87305ea2dc57988641a4d4ede255ba5c974addf29c7e643"
+}
