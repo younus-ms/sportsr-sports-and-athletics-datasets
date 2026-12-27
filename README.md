@@ -11,7 +11,7 @@
 
 | الملف | ما هو |
 |---|---|
-| `index.html` | التطبيق كله في ملف واحد: البيانات والتحليلات مدمجة (342 كيلوبايت). افتحه بأي متصفح، بلا خادم وبلا إنترنت. |
+| `build/` | سكربتات البناء التي تجمع التطبيق من المصدر؛ الحزمة المصدرية لا تحتوي ملف التطبيق المبني. |
 | `README.md` | هذا الملف: عربي ثم إنجليزي. |
 | `LOG.md` | سجل البناء: الخطوات والقرارات ونتائج التحقق. |
 | `CODE-GUIDE.md` | دليل الكود: أين يعيش كل جزء وكيف تعدّله. |
@@ -77,7 +77,7 @@ One project folder inside the Open Data folder: a single offline analysis app, A
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole app in one file with data and analyses embedded (342 KB). Open it in any browser; no server, no internet. |
+| `build/` | The build scripts that assemble the app from source; the source package contains no prebuilt app file. |
 | `README.md` | This file: Arabic then English. |
 | `LOG.md` | Build log: steps, decisions, verification results. |
 | `CODE-GUIDE.md` | Code guide: where each part lives and how to change it. |
