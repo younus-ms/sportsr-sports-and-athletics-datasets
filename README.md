@@ -122,3 +122,17 @@ None of the nine tables carries a nationality, country or IOC field in any of it
 - One PGA event has no winner row, so a full winners list is not possible from this file.
 - Tennis and golf seasons are labelled by tour year, which starts before the calendar year; the app uses dates, not labels.
 - Two English football rows carry a wrong goal-difference column; the scores themselves are consistent.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/extract.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/extract.py` to run after fetching the data from the source.
